@@ -24,3 +24,18 @@
 * https://docs.typo3.org/typo3cms/extensions/dated_news/
 * https://github.com/daCyberpunk/dated_news
 
+# Planned Extensions
+
+## fl_realurl_image 
+* https://extensions.typo3.org/extension/fl_realurl_image/
+
+## rx_shariff 
+* https://extensions.typo3.org/extension/rx_shariff/
+
+## cal 
+* https://extensions.typo3.org/extension/cal/
+* https://git.typo3.org/TYPO3CMS/Extensions/cal.git
+* https://forge.typo3.org/projects/extension-cal
+* https://docs.typo3.org/typo3cms/extensions/cal/
+
+
