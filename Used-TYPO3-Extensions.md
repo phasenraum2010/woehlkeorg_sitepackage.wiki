@@ -19,3 +19,8 @@
 * https://extensions.typo3.org/extension/news/
 * https://docs.typo3.org/typo3cms/extensions/news/
 * https://github.com/georgringer/news
+
+## dated_news
+* https://docs.typo3.org/typo3cms/extensions/dated_news/
+* https://github.com/daCyberpunk/dated_news
+
